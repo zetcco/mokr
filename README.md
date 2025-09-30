@@ -17,3 +17,5 @@ Capslock + p -> Screenshot
 4. Optionally add it to `~/.zshrc` to run it on startup
 
 Known issues: End/Home doesn't work with the Terminal.
+
+This was entirely vibe-coded 🙂
