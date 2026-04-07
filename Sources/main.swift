@@ -1,5 +1,5 @@
 import Cocoa
-import Carbon.HIToolbox   // for kVK_* constants
+import Carbon.HIToolbox 
 
 // H/J/K/L → Left/Down/Up/Right
 let arrowMap: [CGKeyCode: CGKeyCode] = [
@@ -64,14 +64,13 @@ func installEventTap() {
           return nil
         }
 
-        // 4) Emoji panel (Control + .) → send Control+Command+Space
+        // 4) TRIGGER FLAMOJI (Cmd + Option + E) via Dot (.)
         if code == CGKeyCode(kVK_ANSI_Period) {
-          post(CGKeyCode(kVK_Space), flags: [.maskCommand, .maskControl])
+          post(CGKeyCode(kVK_ANSI_E), flags: [.maskCommand, .maskAlternate])
           return nil
         }
       }
 
-      // For everything else (including unknown Control+combos), let it through
       return Unmanaged.passRetained(event)
     },
     userInfo: nil
