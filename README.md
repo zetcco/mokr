@@ -1,4 +1,4 @@
-# mokr ⌨️
+# mokr (MacOs Keyboard Remapper) ⌨️
 
 A high-performance, low-level macOS keyboard remapper designed to turn the useless Caps Lock key into a power-user navigation layer. Designed for environments where you are restricted from installing third-party software but have the freedom to run your own compiled binaries.
 
