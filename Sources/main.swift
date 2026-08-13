@@ -31,6 +31,16 @@ func installEventTap() {
       let code  = CGKeyCode(event.getIntegerValueField(.keyboardEventKeycode))
       let flags = event.flags
 
+      // Cmd+1 → Cmd+Shift+` (cycle windows backward), independent of CapsLock/Control
+      if code == CGKeyCode(kVK_ANSI_1),
+         flags.contains(.maskCommand),
+         !flags.contains(.maskShift),
+         !flags.contains(.maskAlternate),
+         !flags.contains(.maskControl) {
+        post(CGKeyCode(kVK_ANSI_Grave), flags: [.maskCommand, .maskShift])
+        return nil
+      }
+
       // Only consider events with the remapped CapsLock→Control held
       if flags.contains(.maskControl) {
         // 1) Vim arrows (char or word)

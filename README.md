@@ -50,6 +50,7 @@ Because `mokr` intercepts hardware events, you **must** grant Accessibility perm
 | `Caps + ]` | `Cmd + →` | End / Next Tab |
 | `Caps + P` | `Cmd + Shift + 5` | Screenshot Selection UI |
 | `Caps + .` | `Cmd + Opt + E` | Open Flamoji Panel |
+| `Cmd + 1` | `Cmd + Shift + \`` | Cycle windows backward (no CapsLock needed; `Cmd+\`` itself is untouched) |
 
 ---
 
